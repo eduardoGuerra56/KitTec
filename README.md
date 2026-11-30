@@ -112,6 +112,10 @@ Você também pode ter listas diferentes para cada setor, por exemplo `apps-fina
 - Log completo de cada execução na pasta `logs`
 - Código de saída `1` se algo falhar (útil para automação)
 
+## Licença
+
+[MIT](LICENSE). Pode usar, modificar e distribuir à vontade. A ferramenta é fornecida **sem garantia**: use por sua conta e risco.
+
 ## Autor
 
 **Eduardo Guerra**, Analista de Suporte | Service Desk
